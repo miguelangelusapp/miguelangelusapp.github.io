@@ -761,6 +761,12 @@ body.com-app-instalar { padding-bottom: 80px; }
 .pt-produto h2 { font-family: var(--titulo); font-size: 24px; margin: 0 0 6px; }
 .pt-produto-acoes { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px !important; }
 .pt-versao { font-size: 13px; color: var(--tinta-suave); }
+/* (02/01/2027) 🚧 programa em construção: selo listrado e o cartão um pouco apagado */
+.pt-obra { border-style: dashed; }
+.pt-obra .pt-produto-icone { filter: saturate(.75); }
+.pt-selo-obra { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em;
+  color: #5a3b00; background: repeating-linear-gradient(135deg, #ffd24a 0 10px, #ffe28a 10px 20px); }
+.botao.botao-suave { background: transparent; color: var(--rubrica); border: 1.5px solid currentColor; }
 .pt-parceiros { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .pt-parceiros li { background: var(--folha); border: 1px solid var(--linha); border-radius: 999px; padding: 8px 16px; font-weight: 600; }
 .pt-parceiros li a { color: var(--tinta); text-decoration: none; }
