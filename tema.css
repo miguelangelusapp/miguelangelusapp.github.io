@@ -2,7 +2,7 @@
 :root{--papel:#f5f5f3;--papel-escuro:#e9e9e5;--folha:#ffffff;--tinta:#222222;--tinta-suave:#555555;--rubrica:#b3261e;--ouro:#9a9a9a;--linha:#dddddd;--serifa:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--rubrica:#2f6fd1;--titulo:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--ouro:#ffb300;--sombra:0 1px 3px rgba(0,0,0,.08);}
 .pt-card,.pt-caixa,.pt-cartaz,.pt-campanha,.pt-comunidade{box-shadow:var(--sombra)}
 .pt-card,.pt-caixa,.pt-cartaz,.pt-campanha,.pt-comunidade,.pt-destaque,.pt-livro,.pt-banner img,.cartao,.video-inf,.pastoral-cartao,.folha{border-radius:18px}
-.topo,main,.portal-site main,.portal-site .topo{max-width:1200px}
+.topo,main,.portal-site main,.portal-site .topo{max-width:1400px}
 
 /* ---- CSS avançado do Estúdio (vem por último: pode desfazer o que está acima) ---- */
 .topo{background:linear-gradient(90deg,#0c1a36,#1b3f73 55%,#2f6fd1);color:#fff}
@@ -42,7 +42,7 @@
 .pt-video-moldura{border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.18)}
 .topo .menu a[href^="pagina-"]:not([href="pagina-aprenda.html"]),.topo .menu a[href="secoes.html"]{display:none}
 /* faixa do topo de ponta a ponta, com o nome à esquerda e o menu à direita, alinhados ao conteúdo */
-.portal-site .topo,.topo{max-width:none!important;width:100%;margin:0!important;border-radius:0!important;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px max(20px,calc((100% - 1200px)/2))!important;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px rgba(12,26,54,.25)}
+.portal-site .topo,.topo{max-width:none!important;width:100%;margin:0!important;border-radius:0!important;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px max(20px,calc((100% - 1400px)/2))!important;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px rgba(12,26,54,.25)}
 .topo .marca{display:flex;align-items:center;gap:12px;margin:0}
 .topo .marca .brasao{width:46px;height:46px;border-radius:12px}
 .topo .marca-txt{text-align:left}
