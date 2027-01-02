@@ -41,3 +41,11 @@
 .pt-banner p{text-align:center;color:#555;font-size:.92em;margin-top:8px}
 .pt-video-moldura{border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.18)}
 .topo .menu a[href^="pagina-"]:not([href="pagina-aprenda.html"]),.topo .menu a[href="secoes.html"]{display:none}
+/* faixa do topo de ponta a ponta, com o nome à esquerda e o menu à direita, alinhados ao conteúdo */
+.portal-site .topo,.topo{max-width:none!important;width:100%;margin:0!important;border-radius:0!important;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:12px max(20px,calc((100% - 1200px)/2))!important;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px rgba(12,26,54,.25)}
+.topo .marca{display:flex;align-items:center;gap:12px;margin:0}
+.topo .marca .brasao{width:46px;height:46px;border-radius:12px}
+.topo .marca-txt{text-align:left}
+.topo .marca .livro{font-size:1.35em}
+.topo .menu{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:flex-end;margin:0}
+@media (max-width:760px){.portal-site .topo,.topo{justify-content:center;padding:10px 14px!important}.topo .menu{justify-content:center}}
