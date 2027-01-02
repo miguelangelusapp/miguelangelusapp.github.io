@@ -37,3 +37,7 @@
 .pt-produto:has(img[src$="logo-20270102124151.png"]){--cor:#f57c00}
 .pt-produto:has(img[src$="logo-20270102124156.png"]){--cor:#d81b8c}
 @media (prefers-reduced-motion:reduce){.pt-sobre-capa img,.pt-sobre-foto{animation:none}.pt-produto,.pt-produto .pt-produto-icone{transition:none}}
+.pt-banner img{max-height:540px;width:auto;max-width:100%;margin:0 auto;display:block;object-fit:contain;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.pt-banner p{text-align:center;color:#555;font-size:.92em;margin-top:8px}
+.pt-video-moldura{border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.topo .menu a[href^="pagina-"]:not([href="pagina-aprenda.html"]),.topo .menu a[href="secoes.html"]{display:none}

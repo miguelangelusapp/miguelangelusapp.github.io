@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiguelAngelus Lumina · MiguelAngelus</title>
+<meta name="description" content="A ilumina&#231;&#227;o da igreja pelo computador (em constru&#231;&#227;o)">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="tema.css">
+
+<link rel="icon" href="img/logo-20270102124201.png" type="image/png">
+
+</head>
+<body class="portal-site tipo-projeto">
+<header class="topo">
+  <a class="marca" href="index.html">
+    <img class="brasao" src="img/logo-20270102124201.png" alt="">
+    <span class="marca-txt"><span class="livro">MiguelAngelus</span><span class="paroquia">a s&#233;rie de programas para a par&#243;quia</span></span>
+  </a>
+  <nav class="menu"><a href="index.html">In&#237;cio</a><a href="historico.html">Hist&#243;rico</a><a href="secoes.html">Categorias</a><a href="pagina-miguelangelus.html">MiguelAngelus</a><a href="pagina-secretaria.html">Secretaria MiguelAngelus</a><a href="pagina-cast.html">MiguelAngelus Cast</a><a href="pagina-studio.html">Clara Studio</a><a href="pagina-press.html">Clara Press</a><a href="pagina-midias.html">Clara M&#237;dias</a><a href="pagina-mesa.html">MiguelAngelus Mesa</a><a href="pagina-lumina.html" aria-current="page">MiguelAngelus Lumina</a><a href="pagina-aprenda.html">Aprenda</a><a href="sobre.html">Sobre o projeto</a></nav>
+</header>
+<main>
+<header class="pg-cabeca"><h1>MiguelAngelus Lumina</h1><p>A ilumina&#231;&#227;o da igreja pelo computador (em constru&#231;&#227;o)</p></header>
+<div class="portal">
+<section class="pt-caixa pt-produto pt-obra"><img class="pt-produto-icone" src="img/logo-20270102124156.png" alt=""><div class="pt-produto-txt"><span class="pt-selo-obra">🚧 Em construção</span><h2>MiguelAngelus Lumina</h2><p><strong>A ilumina&#231;&#227;o da igreja pelo computador.</strong> Refletores DMX na planta da igreja, com cenas de luz prontas para usar.</p>
+<p class="pt-produto-acoes"></p></div></section>
+<section class="pt-secao pt-texto"><h2 class="pt-faixa">&#128293; Saindo do forno</h2><p>O Lumina est&#225; sendo testado na nossa par&#243;quia. Quando estiver pronto, o bot&#227;o de baixar aparece aqui e nas Novidades.</p>
+</section>
+</div>
+<script>document.querySelectorAll('.pt-agenda li[data-fim]').forEach(e=>{const h=new Date(),p=n=>String(n).padStart(2,'0');if(e.dataset.fim<h.getFullYear()+'-'+p(h.getMonth()+1)+'-'+p(h.getDate()))e.remove()})</script><script>document.querySelectorAll('.pt-produto[data-repo]').forEach(s=>fetch('https://api.github.com/repos/'+s.dataset.repo+'/releases/latest').then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const a=(j.assets||[]).find(x=>/\.(exe|msi|zip|dmg|apk|appimage)$/i.test(x.name)),b=s.querySelector('.pt-baixar'),v=s.querySelector('.pt-versao');if(a&&b)b.href=a.browser_download_url;if(v&&j.tag_name)v.textContent='versão '+j.tag_name.replace(/^v/i,'')}).catch(()=>{}))</script>
+</main>
+
+<footer class="rodape">
+  <p class="logos"><img src="img/logo-20270102124201.png" alt="MiguelAngelus"></p>
+  <p>MiguelAngelus · Da Missa no tel&#227;o ao site da par&#243;quia</p>
+  <p class="miudo"> Contato: contato.miguelangelus@gmail.com</p>
+  
+  <p class="miudo">S&#233;rie MiguelAngelus &#183; gratuita e de c&#243;digo aberto (MIT) &#183; PASCOM da Par&#243;quia S&#227;o Jos&#233; Oper&#225;rio (Ilha do Governador, RJ) · feito com o Clara Press, da série MiguelAngelus.</p>
+  <p class="miudo atualizado" data-atualizado hidden></p><script src="atualizado.js" defer></script>
+</footer>
+</body>
+</html>
