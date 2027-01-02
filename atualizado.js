@@ -1,1 +1,1 @@
-document.querySelectorAll('[data-atualizado]').forEach(e=>{e.textContent="Site atualizado em 02/01/2027 \u00E0s 13h32";e.hidden=false})
+document.querySelectorAll('[data-atualizado]').forEach(e=>{e.textContent="Site atualizado em 02/01/2027 \u00E0s 13h33";e.hidden=false})
